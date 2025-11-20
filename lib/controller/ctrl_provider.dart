@@ -10,3 +10,4 @@ final steganographyProvider = Provider.autoDispose<SteganographyController>((ref
 final encryptProvider = StateProvider.autoDispose<String>((ref) => '');
 final decryptProvider = StateProvider.autoDispose<String>((ref) => '');
 final imageProvider = StateProvider.autoDispose<img.Image?>((ref) => null);
+final isImageEmbeddedProvider = StateProvider<bool>((ref) => false);
